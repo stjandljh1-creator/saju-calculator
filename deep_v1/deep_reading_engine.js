@@ -685,7 +685,7 @@ function buildReading(inp, X) {
         single ? `30·60세에 가장 가까운 대운 시작 나이(${c1}세, ${c2}세)로 나눈 우리의 간단한 3단계; 이 구간 대운은 ${domCat ? L.cat[domCat].ko : '한 주제 없음'} 쪽; ${palTxtKo}.`
           : `단순 30·60세로 나눈 우리의 간단한 3단계; 두 방향 대운이 ${domCat ? L.cat[domCat].ko : '한 주제 없음'} 쪽; ${palTxtKo}.`,
         (st === 'later' && tu) ? ['notice:time-unknown'] : []));
-      if (ch.minor && (st === 'later' || st === 'middle')) s.noticeMinor = emit('ST_LATE_MINOR'); // 만 14세 미만: 중년·말년 칸은 접고 같은 문안(공용)을 맨 위에 (실장 결정 2, 2026-10-03)
+      if (ch.minor && (st === 'later' || st === 'middle')) s.noticeMinor = emit('ST_LATE_MINOR'); // 만 14세 미만: 중년·말년 칸은 접고 같은 문안(공용)을 맨 위에 (2026-10-03 결정)
       s.stage = { st, range: ranges[st], fit, domCat, timing };
     });
   }

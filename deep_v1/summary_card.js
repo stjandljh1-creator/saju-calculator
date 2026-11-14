@@ -1,4 +1,4 @@
-/* K Saju deep reading: summary card (test build 2026-10-03, K사주2, v3 = panel fixes).
+/* K Saju deep reading: summary card (test build 2026-10-03, v3 = panel fixes).
  * "You're a ___ type" + 3 lines (overall / personality / this year), built only from this person's chart.
  * Same input -> same output (variants picked by a hash of the input, like the deep reading engine).
  * No network, no AI call, no storage. Works in the browser (window.KSummaryCard) and in Node (module.exports).

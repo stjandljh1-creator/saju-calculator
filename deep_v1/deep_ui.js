@@ -147,7 +147,7 @@
       '<p class="dr-en"><b>The ten energies</b> (same names as our calculator) describe how each element in your chart relates to your Day Master:<span class="dr-ko"> · 열 가지 기운(십신): 사주의 각 글자가 일간과 맺는 관계를 설명하는 이름이에요.</span></p><ul class="dr-terms-list">' + rows + '</ul></div></details>';
   }
 
-  // ---- summary card + "Read more" cards (K사주2 test build 2026-10-03) ----
+  // ---- summary card + "Read more" cards (test build 2026-10-03) ----
   // one-line preview under each card title
   function previewOf(card, R) {
     var s = R.sections.filter(function (x) { return x.no === card.sec; })[0];
@@ -267,9 +267,9 @@
       if (!allOpen) track('deep_expand_all', null);
       syncAll();
     });
-    // English page: no Korean at all (형님 10/3). Every Korean line is removed from the page, not just hidden.
+    // English page: no Korean at all (10/3 decision). Every Korean line is removed from the page, not just hidden.
     Array.prototype.slice.call(box.querySelectorAll('.dr-ko')).forEach(function (n) { n.parentNode.removeChild(n); });
-    // [10/3 형님 y] under 14: hide the 8 Reports (love, marriage, money, business, health...) and show one line instead
+    // [10/3] under 14: hide the 8 Reports (love, marriage, money, business, health...) and show one line instead
     (function () {
       var grid = document.getElementById('scw-category-grid'), view = document.getElementById('scw-report-view'), note = document.getElementById('dr-reports-minor');
       if (!grid) return;
