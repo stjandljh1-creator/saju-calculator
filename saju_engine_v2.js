@@ -1099,7 +1099,7 @@
       ko: '웬만해선 남한테 안 기대고 제 힘으로 뚫고 나가는 타입이야. 한번 마음먹으면 어지간해선 안 꺾여.'
     },
     '신약': {
-      en: "Try to carry everything solo and you burn out fast — you do your best work with someone backing you up.",
+      en: "When you try to carry everything solo, you tend to run low sooner than you'd like. You do your best work with someone backing you up.",
       ko: '혼자 다 짊어지려고 하면 금방 지치는 타입이야. 옆에서 받쳐주는 사람이 있을 때 진짜 힘이 나.'
     },
     '중화': {

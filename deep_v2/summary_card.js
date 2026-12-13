@@ -16,27 +16,27 @@
   // Season-change months (辰未戌丑) read as the late part of their season for Wood, Fire, Metal and Water;
   // only Earth Day Masters use the season-change image (Earth rules those months).
   var IMG = {
-    wood_spring: ['Wood born in spring is a tree in its own season: you may grow fast, and the skill is choosing which branches to keep.', '봄에 태어난 나무는 제철을 만난 나무예요. 빨리 자랄 수 있고, 어떤 가지를 남길지 고르는 것이 실력이에요.'],
-    wood_summer: ['Wood born in summer is a tree in full leaf under a strong sun: your energy may pour outward, and rest is what keeps you green.', '여름에 태어난 나무는 뜨거운 해 아래 잎이 무성한 나무예요. 기운이 밖으로 쏟아지기 쉬워서, 쉬는 시간이 푸름을 지켜 줘요.'],
+    wood_spring: ['Wood born in spring is a tree in its own season: you grow fast, and the skill is choosing which branches to keep.', '봄에 태어난 나무는 제철을 만난 나무예요. 빨리 자랄 수 있고, 어떤 가지를 남길지 고르는 것이 실력이에요.'],
+    wood_summer: ['Wood born in summer is a tree in full leaf under a strong sun: your energy pours outward, and rest is what keeps you green.', '여름에 태어난 나무는 뜨거운 해 아래 잎이 무성한 나무예요. 기운이 밖으로 쏟아지기 쉬워서, 쉬는 시간이 푸름을 지켜 줘요.'],
     wood_autumn: ['Wood born in autumn is a tree in pruning season: outside demands may have shaped you in ways you didn’t plan.', '가을에 태어난 나무는 가지치기 철의 나무예요. 바깥의 요구가 계획에 없던 방향으로 당신을 다듬었을 수 있어요.'],
     wood_winter: ['Wood born in winter is a tree waiting under snow: your growth may look slow from outside while your roots quietly deepen.', '겨울에 태어난 나무는 눈 아래에서 기다리는 나무예요. 겉으로는 더뎌 보여도 뿌리는 조용히 깊어지고 있을 수 있어요.'],
-    fire_spring: ['Fire born in spring is a flame fed by fresh wood: support may reach you easily, and the real question is where to direct that warmth.', '봄에 태어난 불은 새 나무가 받쳐 주는 불꽃이에요. 도움이 쉽게 닿을 수 있어서, 그 따뜻함을 어디로 보낼지가 진짜 질문이에요.'],
-    fire_summer: ['Fire born in summer is a flame at noon: you may burn bright and fast, so pacing yourself matters as much as the spark.', '여름에 태어난 불은 한낮의 불꽃이에요. 밝고 빠르게 타오를 수 있어서, 불씨만큼이나 속도 조절이 중요해요.'],
+    fire_spring: ['Fire born in spring is a flame fed by fresh wood: support reaches you easily, and the real question is where to direct that warmth.', '봄에 태어난 불은 새 나무가 받쳐 주는 불꽃이에요. 도움이 쉽게 닿을 수 있어서, 그 따뜻함을 어디로 보낼지가 진짜 질문이에요.'],
+    fire_summer: ['Fire born in summer is a flame at noon: you burn bright and fast, so pacing yourself matters as much as the spark.', '여름에 태어난 불은 한낮의 불꽃이에요. 밝고 빠르게 타오를 수 있어서, 불씨만큼이나 속도 조절이 중요해요.'],
     fire_autumn: ['Fire born in autumn is a lamp lit as the days grow shorter: your warmth may be valued most when people around you are cooling off.', '가을에 태어난 불은 해가 짧아질 때 켜는 등불이에요. 주변이 식어 갈 때 당신의 따뜻함이 가장 귀하게 느껴질 수 있어요.'],
-    fire_winter: ['Fire born in winter is a hearth in a cold house: people may gather around your warmth, and looking after your own fire is what lets it last.', '겨울에 태어난 불은 추운 집의 화롯불이에요. 사람들이 당신 곁에 모일 수 있고, 내 불을 돌보는 일이 그 온기를 오래 가게 해 줘요.'],
+    fire_winter: ['Fire born in winter is a hearth in a cold house: people gather around your warmth, and looking after your own fire is what lets it last.', '겨울에 태어난 불은 추운 집의 화롯불이에요. 사람들이 당신 곁에 모일 수 있고, 내 불을 돌보는 일이 그 온기를 오래 가게 해 줘요.'],
     earth_spring: ['Earth born in spring is a field being plowed: the growth around you may feel crowded at times, and that can make you fertile ground.', '봄에 태어난 흙은 갈아엎는 밭이에요. 주변의 자람이 때로는 빽빽하게 느껴질 수 있지만, 그 힘이 당신을 기름진 땅으로 만들 수 있어요.'],
-    earth_summer: ['Earth born in summer is warm, sun-baked ground: you may be solid and steady, and a little water, like rest and listening, keeps you from drying out.', '여름에 태어난 흙은 햇볕에 데워진 땅이에요. 단단하고 든든한 편이고, 쉬기와 듣기 같은 약간의 물이 땅이 메마르지 않게 해 줘요.'],
-    earth_autumn: ['Earth born in autumn is a field after the harvest: what you grow may flow out to other people, so refilling yourself matters.', '가을에 태어난 흙은 추수를 마친 밭이에요. 당신이 키운 것이 다른 사람에게 흘러가기 쉬워서, 스스로를 다시 채우는 일이 중요해요.'],
+    earth_summer: ['Earth born in summer is warm, sun-baked ground: you’re solid and steady, and a little water, like rest and listening, keeps you from drying out.', '여름에 태어난 흙은 햇볕에 데워진 땅이에요. 단단하고 든든한 편이고, 쉬기와 듣기 같은 약간의 물이 땅이 메마르지 않게 해 줘요.'],
+    earth_autumn: ['Earth born in autumn is a field after the harvest: what you grow flows out to other people, so refilling yourself matters.', '가을에 태어난 흙은 추수를 마친 밭이에요. 당신이 키운 것이 다른 사람에게 흘러가기 쉬워서, 스스로를 다시 채우는 일이 중요해요.'],
     earth_winter: ['Earth born in winter is frozen ground: you may take time to warm up, and once you do, you can hold steady while others shift.', '겨울에 태어난 흙은 얼어 있는 땅이에요. 마음이 풀리는 데 시간이 걸릴 수 있지만, 한번 풀리면 남들이 흔들릴 때 버텨 줄 수 있어요.'],
-    earth_cusp: ['Earth born in a month when one season turns into the next is the ground between two seasons: you may be the steady middle that links one phase to the next.', '계절이 바뀌는 달(토왕절)에 태어난 흙은 두 계절 사이의 땅이에요. 한 시기와 다음 시기를 이어 주는 든든한 가운데가 될 수 있어요.'],
+    earth_cusp: ['Earth born between seasons is the ground where one season meets the next: you may be the steady middle that links one phase to the next.', '계절이 바뀌는 달(토왕절)에 태어난 흙은 두 계절 사이의 땅이에요. 한 시기와 다음 시기를 이어 주는 든든한 가운데가 될 수 있어요.'],
     metal_spring: ['Metal born in spring is a blade among fast-growing plants: you may be the one who clears a path and trims what has grown wild.', '봄에 태어난 쇠는 빨리 자라는 풀숲 속의 칼이에요. 길을 내고 웃자란 것을 정리하는 사람이 될 수 있어요.'],
     metal_summer: ['Metal born in summer is metal in the forge: tough seasons may have left you with a sharper sense of what you need.', '여름에 태어난 쇠는 용광로 속의 쇠예요. 힘든 시기가 내게 필요한 것을 더 또렷이 알게 해 주었을 수 있어요.'],
-    metal_autumn: ['Metal born in autumn is metal in its own season: your edges may be sharp and clear, and the skill is knowing when to put them away.', '가을에 태어난 쇠는 제철을 만난 쇠예요. 날이 또렷하고 날카로울 수 있어서, 언제 거둘지 아는 것이 실력이에요.'],
+    metal_autumn: ['Metal born in autumn is metal in its own season: your edges are sharp and clear, and the skill is knowing when to put them away.', '가을에 태어난 쇠는 제철을 만난 쇠예요. 날이 또렷하고 날카로울 수 있어서, 언제 거둘지 아는 것이 실력이에요.'],
     metal_winter: ['Metal born in winter is cold steel in icy water: your thinking may run clear and sharp, and warmth from people can keep it from turning cold.', '겨울에 태어난 쇠는 찬물 속의 차가운 쇠예요. 생각이 맑고 날카로울 수 있고, 사람들의 온기가 그 생각이 차갑게 식지 않게 해 줄 수 있어요.'],
-    water_spring: ['Water born in spring is a stream feeding new growth: your energy may flow into other people’s plans, so keep some for your own.', '봄에 태어난 물은 새싹을 키우는 시냇물이에요. 기운이 남의 계획으로 흘러가기 쉬우니, 내 몫도 남겨 두세요.'],
-    water_summer: ['Water born in summer is a cool spring on a hot day: people may come to you for calm, so keep your own spring filled too.', '여름에 태어난 물은 더운 날의 시원한 샘물이에요. 사람들이 마음을 식히러 찾아올 수 있으니, 내 샘도 채워 두세요.'],
-    water_autumn: ['Water born in autumn is a river filling from the mountains: ideas and help may flow toward you, and firm riverbanks give all of it a shape.', '가을에 태어난 물은 산에서 물을 받아 불어나는 강이에요. 생각과 도움이 모여들 수 있고, 든든한 둑이 그것에 모양을 잡아 줘요.'],
-    water_winter: ['Water born in winter is deep, still water: you may think long and quietly, and a little warmth is what gets that depth moving.', '겨울에 태어난 물은 깊고 고요한 물이에요. 오래 조용히 생각하는 편일 수 있고, 약간의 온기가 그 깊이를 움직이게 해 줘요.']
+    water_spring: ['Water born in spring is a stream feeding new growth: your energy flows into other people’s plans, so keep some for your own.', '봄에 태어난 물은 새싹을 키우는 시냇물이에요. 기운이 남의 계획으로 흘러가기 쉬우니, 내 몫도 남겨 두세요.'],
+    water_summer: ['Water born in summer is a cool spring on a hot day: people come to you for calm, so keep your own spring filled too.', '여름에 태어난 물은 더운 날의 시원한 샘물이에요. 사람들이 마음을 식히러 찾아올 수 있으니, 내 샘도 채워 두세요.'],
+    water_autumn: ['Water born in autumn is a river filling from the mountains: ideas and help flow toward you, and firm riverbanks give all of it a shape.', '가을에 태어난 물은 산에서 물을 받아 불어나는 강이에요. 생각과 도움이 모여들 수 있고, 든든한 둑이 그것에 모양을 잡아 줘요.'],
+    water_winter: ['Water born in winter is deep, still water: you think long and quietly, and a little warmth is what gets that depth moving.', '겨울에 태어난 물은 깊고 고요한 물이에요. 오래 조용히 생각하는 편일 수 있고, 약간의 온기가 그 깊이를 움직이게 해 줘요.']
   };
   // Sunshine (丙) is the sun, not a lamp or a hearth: its own autumn and winter images
   var IMG_BING = {
@@ -50,8 +50,8 @@
   };
   // Gem (辛) is polished jewelry, not a blade: its own spring and summer images
   var IMG_XIN = {
-    spring: ['Metal born in spring is a polished gem among fresh blossoms: you may notice fine details others miss, and the skill is choosing where to shine.', '봄에 태어난 쇠는 새 꽃 사이의 다듬은 보석이에요. 남이 못 보는 세밀한 부분을 알아볼 수 있고, 어디에서 빛날지 고르는 것이 실력이에요.'],
-    summer: ['Metal born in summer is a gem in bright sunlight: you may shine under attention, and some shade helps you keep your polish.', '여름에 태어난 쇠는 밝은 햇빛 아래의 보석이에요. 주목받을 때 빛날 수 있고, 가끔 그늘에서 쉬어야 광택이 오래가요.']
+    spring: ['Metal born in spring is a polished gem among fresh blossoms: you notice fine details others miss, and the skill is choosing where to shine.', '봄에 태어난 쇠는 새 꽃 사이의 다듬은 보석이에요. 남이 못 보는 세밀한 부분을 알아볼 수 있고, 어디에서 빛날지 고르는 것이 실력이에요.'],
+    summer: ['Metal born in summer is a gem in bright sunlight: you shine under attention, and some shade helps you keep your polish.', '여름에 태어난 쇠는 밝은 햇빛 아래의 보석이에요. 주목받을 때 빛날 수 있고, 가끔 그늘에서 쉬어야 광택이 오래가요.']
   };
   var LATE = { 辰: 'spring', 未: 'summer', 戌: 'autumn', 丑: 'winter' };
   var SEASON_KO = { spring: '봄', summer: '여름', autumn: '가을', winter: '겨울' };
@@ -97,7 +97,7 @@
     jeongjae: [['a quick sense of what something is worth', '무엇이 얼마나 쓸모 있는지 빨리 알아보는 감각'], ['a careful hand with time and resources', '시간과 자원을 아껴 쓰는 손']],
     pyeongwan: [['a readiness to take on hard tasks', '어려운 일을 떠맡는 담력'], ['a protective streak toward people in your care', '내가 챙기는 사람을 지키려는 마음']],
     jeonggwan: [['a habit of taking roles and rules seriously', '맡은 역할과 규칙을 진지하게 대하는 모습'], ['a sense of how things are supposed to be done', '일이 어떻게 돌아가야 하는지에 대한 감각']],
-    pyeonin: [['a taste for odd questions and quiet research', '엉뚱한 질문과 조용한 탐구를 좋아하는 마음'], ['a sharp intuition you may not always explain', '설명하기 어려운 날카로운 직감']],
+    pyeonin: [['a taste for odd questions and quiet research', '엉뚱한 질문과 조용한 탐구를 좋아하는 마음'], ['a sharp intuition you can’t always explain', '설명하기 어려운 날카로운 직감']],
     jeongin: [['a wish to understand first and act second', '먼저 이해하고 나서 움직이려는 마음'], ['a soft spot for teachers, books, and good advice', '선생님, 책, 좋은 조언을 아끼는 마음']]
   };
   var MONTH_MINOR = { pyeongwan: [['a gentle side that looks out for friends', '친구를 살뜰히 챙기는 다정한 면']] };
@@ -146,7 +146,7 @@
       case 'hap':
         return [tY + ' pairs up with ' + PSIGN[p] + ', so ' + a[0] + ' may draw you in closer.', kY + ' 내 ' + BR_KO[p] + '와 짝을 이루어서(육합, 六合), ' + a[1] + '에 더 마음이 갈 수 있어요.'];
       case 'xing': return [tY + ' rubs against ' + PSIGN[p] + ', so small things around ' + a[0] + ' may deserve a calm second look.', kY + ' 내 ' + BR_KO[p] + '와 서로 엇갈려서(형, 刑), ' + a[1] + '에서는 작은 일을 한 번 더 차분히 살펴보면 좋아요.'];
-      case 'zixing': return [tY + ' matches ' + PSIGN[p] + ', so if the same small worry keeps coming back in ' + a[0] + ', try writing it down once and setting it aside.', kY + ' 내 ' + BR_KO[p] + '의 같은 글자를 만나서(자형, 自刑), ' + a[1] + '에서 같은 일이 되풀이되는 듯하면 스스로에게 너그러워지세요.'];
+      case 'zixing': return [tY + ' matches ' + PSIGN[p] + ', so if the same small worry keeps coming back around ' + a[0] + ', try writing it down once and setting it aside.', kY + ' 내 ' + BR_KO[p] + '의 같은 글자를 만나서(자형, 自刑), ' + a[1] + '에서 같은 일이 되풀이되는 듯하면 스스로에게 너그러워지세요.'];
       case 'banhap': { var e2 = EL_NAME[SANHE_EL[yb]]; return [tY + ' teams up with ' + PSIGN[p] + ' as a ' + e2[0] + ' pair, so ' + e2[0] + ' themes may stand out around ' + a[0] + '.', kY + ' 내 ' + BR_KO[p] + '와 ' + e2[1] + '의 반쪽 묶음(반합, 半合)을 이루어서, ' + a[1] + '에서 그 기운이 커질 수 있어요.']; }
       case 'ganhe': return ['This year’s element pairs with ' + PELM[p] + ', so you may weigh other people’s wishes more than usual in ' + a[0] + '.', '올해의 천간이 내 ' + ST_KO[p] + '과(와) 짝을 이루어서(천간합, 天干合), ' + a[1] + '에서 다른 사람의 바람을 평소보다 더 헤아릴 수 있어요.'];
       case 'ganchong': return ['This year’s element pushes against ' + PELM[p] + ', so ' + a[0] + ' may bring mixed feelings.', '올해의 천간이 내 ' + ST_KO[p] + '과(와) 맞서서(천간충, 天干沖), ' + a[1] + '에 대한 마음이 복합적일 수 있어요.'];
@@ -271,10 +271,10 @@
     var l3 = { key: 'year', label: { en: 'This year', ko: '올해' }, en: head[0] + extra[0] + ' ' + c3[0], ko: head[1] + extra[1] + ' ' + c3[1] };
 
     var hl = (R.helpful && R.helpful.length) ? R.helpful[0] : null, why4;
-    if (hl) why4 = [EL_NAME[hl][0] + ' is a balancing element for your chart, so one way to bring it in this week:', EL_NAME[hl][1] + '은(는) 당신 사주의 균형을 잡아 주는 기운이라, 이번 주에 이렇게 들여 볼 수 있어요.'];
+    if (hl) why4 = [EL_NAME[hl][0] + ' is a balancing element for your chart, so here’s one small way to bring it in this week.', EL_NAME[hl][1] + '은(는) 당신 사주의 균형을 잡아 주는 기운이라, 이번 주에 이렇게 들여 볼 수 있어요.'];
     else {
       var cn4 = ch.counts; hl = ['wood', 'fire', 'earth', 'metal', 'water'].reduce(function (a, b) { return cn4[b] < cn4[a] ? b : a; });
-      why4 = [EL_NAME[hl][0] + ' is the scarcest element in your chart, so one way to bring a little in this week:', EL_NAME[hl][1] + '은(는) 당신 사주에 가장 적은 기운이라, 이번 주에 조금 들여 볼 수 있어요.'];
+      why4 = [EL_NAME[hl][0] + ' is the scarcest element in your chart, so here’s one small way to bring a little in this week.', EL_NAME[hl][1] + '은(는) 당신 사주에 가장 적은 기운이라, 이번 주에 조금 들여 볼 수 있어요.'];
     }
     var l4 = { key: 'try', label: { en: 'Try this week', ko: '이번 주 해 볼 일' }, en: why4[0] + ' ' + TRY[hl][0], ko: why4[1] + ' ' + TRY[hl][1] };
 
