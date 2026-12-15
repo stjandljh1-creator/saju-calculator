@@ -144,7 +144,7 @@
       '<p class="dr-en"><b>Day Master</b>: the stem of your day pillar, the character that stands for you (the element of the day you were born).<span class="dr-ko"> · 일간: 태어난 날 기둥의 천간, 나를 뜻하는 글자예요.</span></p>' +
       '<p class="dr-en"><b>Month branch</b>: the part of the chart for the month you were born. One traditional view reads it as how you meet the wider world.<span class="dr-ko"> · 월지: 태어난 달을 나타내는 자리예요. 전통의 한 관점은 이것을 세상을 만나는 모습으로 읽어요.</span></p>' +
       '<p class="dr-en"><b>Saju calendar</b>: months follow the solar terms (Start of Spring falls around February 4), not the moon calendar, and the Saju year changes at Start of Spring, not on January 1.<span class="dr-ko"> · 사주 달력: 달이 아니라 절기를 기준으로 달을 나누고, 해도 1월 1일이 아니라 입춘에 바뀌어요(입춘은 2월 4일 무렵).</span></p>' +
-      '<p class="dr-en"><b>The ten energies</b> (same names as our calculator) describe how each element in your chart relates to your Day Master:<span class="dr-ko"> · 열 가지 기운(십신): 사주의 각 글자가 일간과 맺는 관계를 설명하는 이름이에요.</span></p><ul class="dr-terms-list">' + rows + '</ul></div></details>';
+      '<p class="dr-en"><b>The ten energies</b> (the same names used in your chart) describe how each element in your chart relates to your Day Master:<span class="dr-ko"> · 열 가지 기운(십신): 사주의 각 글자가 일간과 맺는 관계를 설명하는 이름이에요.</span></p><ul class="dr-terms-list">' + rows + '</ul></div></details>';
   }
 
   // ---- summary card + "Read more" cards (test build 2026-10-03) ----
